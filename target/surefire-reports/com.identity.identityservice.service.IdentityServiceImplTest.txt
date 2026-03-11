@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.identity.identityservice.service.IdentityServiceImplTest
--------------------------------------------------------------------------------
-Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.302 s -- in com.identity.identityservice.service.IdentityServiceImplTest
