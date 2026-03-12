@@ -24,7 +24,7 @@ import java.util.Map;
 
 /**
  * REST controller exposing all Identity Service endpoints.
- * Base path: /api/v1/identity
+ * Base path: /jay/api/v1/identity
  */
 @RestController
 @RequestMapping("/api/v1/identity")
@@ -38,7 +38,7 @@ public class IdentityController {
     /**
      * Authenticates a user with username/email and password.
      *
-     * <pre>POST /api/v1/identity/login</pre>
+     * <pre>POST /jay/api/v1/identity/login</pre>
      *
      * @param request the login credentials
      * @return 200 with JWT token on success, or 401 on failure
@@ -54,7 +54,7 @@ public class IdentityController {
     /**
      * Registers a new user account.
      *
-     * <pre>POST /api/v1/identity/register</pre>
+     * <pre>POST /jay/api/v1/identity/register</pre>
      *
      * @param request the registration details
      * @return 201 with the new user ID on success
@@ -72,7 +72,7 @@ public class IdentityController {
     /**
      * Initiates the forgot-password flow by sending a reset link to the user's email.
      *
-     * <pre>POST /api/v1/identity/forgot-password</pre>
+     * <pre>POST /jay/api/v1/identity/forgot-password</pre>
      *
      * @param request the forgot-password request (email)
      * @return 200 indicating the email has been dispatched
@@ -89,7 +89,7 @@ public class IdentityController {
     /**
      * Resets the user's password using the token received by email.
      *
-     * <pre>POST /api/v1/identity/reset-password</pre>
+     * <pre>POST /jay/api/v1/identity/reset-password</pre>
      *
      * @param request the reset details (token + new password)
      * @return 200 on successful password change
@@ -105,7 +105,7 @@ public class IdentityController {
     /**
      * Sends a one-time password (OTP) to the user's registered email address.
      *
-     * <pre>POST /api/v1/identity/otp/send-email</pre>
+     * <pre>POST /jay/api/v1/identity/otp/send-email</pre>
      *
      * @param request the OTP request (email identifier)
      * @return 200 confirming the OTP was dispatched
@@ -121,7 +121,7 @@ public class IdentityController {
     /**
      * Sends a one-time password (OTP) to the user's registered phone number via SMS.
      *
-     * <pre>POST /api/v1/identity/otp/send-sms</pre>
+     * <pre>POST /jay/api/v1/identity/otp/send-sms</pre>
      *
      * @param request the OTP request (phone identifier)
      * @return 200 confirming the OTP was dispatched
@@ -137,7 +137,7 @@ public class IdentityController {
     /**
      * Verifies an OTP code submitted by the user.
      *
-     * <pre>POST /api/v1/identity/otp/verify</pre>
+     * <pre>POST /jay/api/v1/identity/otp/verify</pre>
      *
      * @param request the verify request (identifier + OTP code)
      * @return 200 if the OTP is valid, 400 if invalid or expired
